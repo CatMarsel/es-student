@@ -2,7 +2,6 @@
 #include "hardware/gpio.h"
 
 const uint LED_PIN = 25;
-
 int main()
 {
    gpio_init(LED_PIN);
