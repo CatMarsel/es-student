@@ -1,0 +1,46 @@
+задание: 2.1.6
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+начало: 2026-12-09T21:50:00
+источник: моделирование; пример вывода, адреса памяти иллюстративные, измерения на плате не выполнялись
+   0.000 --> boot_info
+   0.100 <-- boot_info
+   0.102 <-- dbg read_line:95 got boot_info
+   0.104 <-- vector table   0x10000100
+   0.106 <--   stack top    0x20042000
+   0.108 <--   reset        0x100001f7
+   0.110 <--   reset (even) 0x100001f6
+   0.112 <-- gpio in        0xd0000004
+   0.114 <--   led bit      0
+   0.116 <--   gpio_get     0
+   2.120 --> enable
+   2.220 <-- enable
+   2.222 <-- dbg read_line:95 got enable
+   2.224 <-- inf cmd_enable:28 led on
+   4.240 --> boot_info
+   4.340 <-- boot_info
+   4.342 <-- dbg read_line:95 got boot_info
+   4.344 <-- vector table   0x10000100
+   4.346 <--   stack top    0x20042000
+   4.348 <--   reset        0x100001f7
+   4.350 <--   reset (even) 0x100001f6
+   4.352 <-- gpio in        0xd0000004
+   4.354 <--   led bit      1
+   4.356 <--   gpio_get     1
+   6.360 --> disable
+   6.460 <-- disable
+   6.462 <-- dbg read_line:95 got disable
+   6.464 <-- inf cmd_disable:34 led off
+   8.480 --> boot_info
+   8.580 <-- boot_info
+   8.582 <-- dbg read_line:95 got boot_info
+   8.584 <-- vector table   0x10000100
+   8.586 <--   stack top    0x20042000
+   8.588 <--   reset        0x100001f7
+   8.590 <--   reset (even) 0x100001f6
+   8.592 <-- gpio in        0xd0000004
+   8.594 <--   led bit      0
+   8.596 <--   gpio_get     0
+итог: отправлено команд 5, принято строк 33

@@ -1,0 +1,33 @@
+задание: 2.1.2
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+начало: 2026-12-09T21:50:00
+источник: моделирование; пример вывода, адреса памяти иллюстративные, измерения на плате не выполнялись
+   0.000 --> enable
+   0.100 <-- enable
+   0.102 <-- dbg read_line:95 got enable
+   0.104 <-- inf cmd_enable:28 led on
+   2.120 --> disable
+   2.220 <-- disable
+   2.222 <-- dbg read_line:95 got disable
+   2.224 <-- inf cmd_disable:34 led off
+   4.240 --> info
+   4.340 <-- info
+   4.342 <-- dbg read_line:95 got info
+   4.344 <-- project: 211-command-usb
+   4.346 <-- repo: https://github.com/CatMarsel/es-student
+   4.348 <-- board: pico
+   4.350 <-- serial: 0000000000000000
+   4.352 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   4.354 <-- pico-sdk: 2.3.0
+   6.360 --> ping
+   6.460 <-- ping
+   6.462 <-- dbg read_line:95 got ping
+   6.464 <-- pong
+   8.480 --> nosuchcommand
+   8.580 <-- nosuchcommand
+   8.582 <-- dbg read_line:95 got nosuchcommand
+   8.584 <-- err handle_command:79 unknown command: nosuchcommand
+итог: отправлено команд 5, принято строк 20
