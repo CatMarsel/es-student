@@ -21,11 +21,6 @@ uint64_t last_toggle_us = 0;
 const uint CALC_PI_TERMS = 1000000;
 volatile double pi_result;
 
-void uptime(void)
-{
-    printf("uptime: %llu ms\n", time_us_64() / 1000);
-}
-
 void blink(void)
 {
     uint64_t now_us = time_us_64();
