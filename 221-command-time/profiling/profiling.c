@@ -1,9 +1,9 @@
 #include "profiling.h"
 #include "pico/time.h"
 
-// 2 us per iteration: about 500000 per second, approximately 2^19.
+// 2 us per iteration: about 500000 per second, approximately 2^18 for faster recovery.
 // Keep fractional microseconds in units of 1/256 us.
-#define AVG_SHIFT 19
+#define AVG_SHIFT 18
 #define FRACTION_SHIFT 8
 static uint32_t previous_us = 0;
 static uint32_t max_us = 0;
