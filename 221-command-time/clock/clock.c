@@ -3,6 +3,12 @@
 #include "hardware/clocks.h"
 #include "hardware/regs/clocks.h"
 #include "log.h"
+#include "pico/time.h"
+
+void uptime(void)
+{
+    printf("uptime: %llu ms\n", (unsigned long long)(time_us_64() / 1000));
+}
 
 const uint32_t CLK_SYS_LOW_KHZ = 62500;
 
