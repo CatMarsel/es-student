@@ -1,0 +1,28 @@
+задание: 2.2.1
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+начало: 2026-12-09T21:50:00
+источник: моделирование; частоты, времена и адреса являются примерами, не измерениями на плате
+   0.000 --> clk_info
+   0.020 <-- clk_info
+   0.021 <-- dbg read_line:133 got clk_info
+   0.022 <-- signal     set_khz measured_khz
+   0.024 <-- clk_ref      12000        12001
+   0.026 <-- clk_sys     125000       125000
+   0.028 <-- clk_peri    125000       125000
+   0.030 <-- clk_usb      48000        48000
+   0.032 <-- clk_adc      48000        48000
+   0.034 <-- rosc             -         5774
+   2.030 --> info
+   2.050 <-- info
+   2.051 <-- dbg read_line:133 got info
+   2.052 <-- project: 221-command-time
+   2.054 <-- repo: https://github.com/CatMarsel/es-student
+   2.056 <-- board: pico
+   2.058 <-- serial: 0000000000000000
+   2.060 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   2.062 <-- pico-sdk: 2.3.0
+итог: отправлено команд 2, принято строк 17
+

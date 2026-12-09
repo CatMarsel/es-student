@@ -1,0 +1,38 @@
+задание: 2.2.4
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+начало: 2026-12-09T21:50:00
+источник: моделирование; частоты, времена и адреса являются примерами, не измерениями на плате
+   0.000 --> main_time_reset
+   0.020 <-- main_time_reset
+   0.021 <-- dbg read_line:133 got main_time_reset
+   0.022 <-- max reset
+   2.030 --> main_time_exec
+   2.050 <-- main_time_exec
+   2.051 <-- dbg read_line:133 got main_time_exec
+   2.052 <-- iteration avg 2.41 us, max 600 us
+   3.060 --> calc_pi
+   3.080 <-- calc_pi
+   3.081 <-- dbg read_line:133 got calc_pi
+   7.780 <-- pi: 3.14159165
+   7.782 <-- time: 4698 ms
+   9.090 --> main_time_exec
+   9.110 <-- main_time_exec
+   9.111 <-- dbg read_line:133 got main_time_exec
+   9.112 <-- iteration avg 3.06 us, max 4698500 us
+  14.120 --> main_time_exec
+  14.140 <-- main_time_exec
+  14.141 <-- dbg read_line:133 got main_time_exec
+  14.142 <-- iteration avg 3.06 us, max 4698500 us
+  15.150 --> main_time_reset
+  15.170 <-- main_time_reset
+  15.171 <-- dbg read_line:133 got main_time_reset
+  15.172 <-- max reset
+  16.180 --> main_time_exec
+  16.200 <-- main_time_exec
+  16.201 <-- dbg read_line:133 got main_time_exec
+  16.202 <-- iteration avg 2.41 us, max 600 us
+итог: отправлено команд 7, принято строк 22
+
