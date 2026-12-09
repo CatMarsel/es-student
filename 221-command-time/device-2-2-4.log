@@ -21,11 +21,11 @@
    9.090 --> main_time_exec
    9.110 <-- main_time_exec
    9.111 <-- dbg read_line:133 got main_time_exec
-   9.112 <-- iteration avg 3.06 us, max 4698500 us
+   9.112 <-- iteration avg 4.66 us, max 4698500 us
   14.120 --> main_time_exec
   14.140 <-- main_time_exec
   14.141 <-- dbg read_line:133 got main_time_exec
-  14.142 <-- iteration avg 3.06 us, max 4698500 us
+  14.142 <-- iteration avg 2.41 us, max 4698500 us
   15.150 --> main_time_reset
   15.170 <-- main_time_reset
   15.171 <-- dbg read_line:133 got main_time_reset
