@@ -5,16 +5,67 @@
 порт: SIMULATED
 источник: модель, не измерения физической платы
 начало: 2026-12-09T22:00:00
-   0,000 --> mic_bias
-   0,020 <-- mic: bias 1.250 V
-   0,522 --> mic_level
-   0,542 <-- mic: level 2.0 mV rms, peak 4.0 mV, 100 ms
-   1,044 --> mic_level 50
-   1,064 <-- mic: level 2.0 mV rms, peak 4.0 mV, 50 ms
-   1,566 --> mic_level 185
-   1,586 <-- mic: level 2.0 mV rms, peak 4.0 mV, 185 ms
-   2,088 --> mic_level 0
-   2,108 <-- error: ms must be 1..185
-   2,610 --> mic_level 200
-   2,630 <-- error: ms must be 1..185
-итог: отправлено кадров 6, принято строк 6
+   0.000 --> 
+   0.500 --> help
+   0.520 <-- help
+   0.522 <-- help             list of commands
+   0.524 <-- timer_blink_start timer blink
+   0.526 <-- timer_blink_stop stop timer
+   0.528 <-- cap_start        capture
+   0.530 <-- cap_dump         dump samples
+   0.532 <-- dma_cap          DMA capture
+   0.534 <-- stream_start     start stream
+   0.536 <-- stream_stop      stop stream
+   0.538 <-- generate_tone    tone
+   0.540 <-- wdt_enable       watchdog
+   0.542 <-- hang             hang
+   0.544 <-- reset_reason     reset reason
+   0.546 <-- mic_bias         microphone bias
+   0.548 <-- mic_level        microphone level
+   0.550 <-- get_voltage      read voltage
+   0.552 <-- get_temp         read temperature
+   0.554 <-- tm_start         start telemetry: tm_start [<period_ms>]
+   0.556 <-- tm_stop          stop telemetry
+   0.558 <-- charge_on        charge RC
+   0.560 <-- charge_off       discharge RC
+   0.562 <-- info             device passport
+   0.564 <-- uptime           time since reset
+   0.566 <-- led_enable       turn LED on
+   0.568 <-- led_disable      turn LED off
+   0.570 <-- led_blink        blink LED
+   0.572 <-- led_period       set period: led_period <period_ms>
+   0.574 <-- button           button state and press count
+   0.576 <-- pi_start         start pi: pi_start [<terms>]
+   0.578 <-- pi               pi result or status
+   0.580 <-- profiling        stopwatch results
+   0.582 <-- profiling_reset  reset stopwatches
+   1.500 --> info
+   1.520 <-- info
+   1.522 <-- name: 321-audio-recorder
+   1.524 <-- version: 1.0.0
+   1.526 <-- project: 321-audio-recorder
+   1.528 <-- repo: https://github.com/CatMarsel/es-student
+   1.530 <-- board: pico
+   1.532 <-- serial: 0000000000000000
+   1.534 <-- chip: manufacturer 0x000, part 0x0000, revision 0
+   1.536 <-- pico-sdk: simulated
+   2.500 --> mic_bias
+   2.520 <-- mic_bias
+   2.522 <-- mic: bias 1.250 V
+   3.000 --> mic_level
+   3.020 <-- mic_level
+   3.022 <-- mic: level 2.0 mV rms, peak 4.0 mV, 100 ms
+   3.500 --> mic_level 50
+   3.520 <-- mic_level 50
+   3.522 <-- mic: level 2.0 mV rms, peak 4.0 mV, 50 ms
+   4.000 --> mic_level 185
+   4.020 <-- mic_level 185
+   4.022 <-- mic: level 2.0 mV rms, peak 4.0 mV, 185 ms
+   4.500 --> mic_level 0
+   4.520 <-- mic_level 0
+   4.522 <-- error: ms must be 1..185
+   5.000 --> mic_level 200
+   5.020 <-- mic_level 200
+   5.022 <-- error: ms must be 1..185
+итог: отправлено кадров 9, принято строк 53
+

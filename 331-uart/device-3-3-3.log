@@ -5,75 +5,145 @@
 порт: SIMULATED
 источник: модель, не измерения физической платы
 начало: 2026-12-09T22:00:00
-   0,000 --> loop pins
-   0,020 <-- loop: pins
-   0,522 --> parity none none
-   0,542 <-- parity: uart0 none, uart1 none
-   1,044 --> link ping
-   1,064 <-- 0->1: ping err: none
-   1,066 <-- 1->0: ping err: none
-   1,568 --> baud_shift 0
-   1,588 <-- baud_shift: uart1 115200 baud
-   2,090 --> text
-   2,110 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   2,612 --> baud_shift 2
-   2,632 <-- baud_shift: uart1 117504 baud
-   3,134 --> text
-   3,154 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   3,656 --> baud_shift -2
-   3,676 <-- baud_shift: uart1 112896 baud
-   4,178 --> text
-   4,198 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   4,700 --> baud_shift -3
-   4,720 <-- baud_shift: uart1 111744 baud
-   5,222 --> text
-   5,242 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   5,744 --> baud_shift -4
-   5,764 <-- baud_shift: uart1 110592 baud
-   6,266 --> text
-   6,286 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   6,788 --> baud_shift -5
-   6,808 <-- baud_shift: uart1 109440 baud
-   7,310 --> text
-   7,330 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
-   7,832 --> baud_shift -6
-   7,852 <-- baud_shift: uart1 108288 baud
-   8,354 --> text
-   8,374 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
-   8,876 --> baud_shift 3
-   8,896 <-- baud_shift: uart1 118656 baud
-   9,398 --> text
-   9,418 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-   9,920 --> baud_shift 4
-   9,940 <-- baud_shift: uart1 119808 baud
-  10,442 --> text
-  10,462 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-  10,964 --> baud_shift 5
-  10,984 <-- baud_shift: uart1 120960 baud
-  11,486 --> text
-  11,506 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
-  12,008 --> baud_shift 6
-  12,028 <-- baud_shift: uart1 122112 baud
-  12,530 --> text
-  12,550 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
-  13,052 --> baud_shift -10
-  13,072 <-- baud_shift: uart1 103680 baud
-  13,574 --> text
-  13,594 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
-  14,096 --> baud_shift 0
-  14,116 <-- baud_shift: uart1 115200 baud
-  14,618 --> text
-  14,638 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-  15,140 --> parity even odd
-  15,160 <-- parity: uart0 even, uart1 odd
-  15,662 --> text
-  15,682 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: PE
-  16,184 --> parity none none
-  16,204 <-- parity: uart0 none, uart1 none
-  16,706 --> text
-  16,726 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
-  17,228 --> baud_shift 60
-  17,248 <-- error: percent must be -50..50
-  17,750 --> parity even
-  17,770 <-- error: usage parity none|even|odd none|even|odd
-итог: отправлено кадров 35, принято строк 36
+   0.000 --> 
+   0.500 --> help
+   0.520 <-- help
+   0.522 <-- help             list of commands
+   0.524 <-- edge             edge pp|od
+   0.526 <-- loop             loop internal|pins
+   0.528 <-- echo             echo <text>
+   0.530 <-- link             link <text>
+   0.532 <-- baud_shift       baud_shift <percent>
+   0.534 <-- text             test text
+   0.536 <-- parity           parity modes
+   0.538 <-- block            block irq|poll
+   0.540 <-- scope            scope <baud> <text>
+   0.542 <-- info             device passport
+   0.544 <-- uptime           time since reset
+   0.546 <-- led_enable       turn LED on
+   0.548 <-- led_disable      turn LED off
+   0.550 <-- led_blink        blink LED
+   0.552 <-- led_period       set period: led_period <period_ms>
+   0.554 <-- button           button state and press count
+   0.556 <-- pi_start         start pi: pi_start [<terms>]
+   0.558 <-- pi               pi result or status
+   0.560 <-- profiling        stopwatch results
+   0.562 <-- profiling_reset  reset stopwatches
+   1.500 --> info
+   1.520 <-- info
+   1.522 <-- name: 331-uart
+   1.524 <-- version: 1.0.0
+   1.526 <-- project: 331-uart
+   1.528 <-- repo: https://github.com/CatMarsel/es-student
+   1.530 <-- board: pico
+   1.532 <-- serial: 0000000000000000
+   1.534 <-- chip: manufacturer 0x000, part 0x0000, revision 0
+   1.536 <-- pico-sdk: simulated
+   2.500 --> loop pins
+   2.520 <-- loop pins
+   2.522 <-- loop: pins
+   3.000 --> parity none none
+   3.020 <-- parity none none
+   3.022 <-- parity: uart0 none, uart1 none
+   3.500 --> link ping
+   3.520 <-- link ping
+   3.522 <-- 0->1: ping err: none
+   3.524 <-- 1->0: ping err: none
+   4.000 --> baud_shift 0
+   4.020 <-- baud_shift 0
+   4.022 <-- baud_shift: uart1 115200 baud
+   4.500 --> text
+   4.520 <-- text
+   4.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   5.000 --> baud_shift 2
+   5.020 <-- baud_shift 2
+   5.022 <-- baud_shift: uart1 117504 baud
+   5.500 --> text
+   5.520 <-- text
+   5.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   6.000 --> baud_shift -2
+   6.020 <-- baud_shift -2
+   6.022 <-- baud_shift: uart1 112896 baud
+   6.500 --> text
+   6.520 <-- text
+   6.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   7.000 --> baud_shift -3
+   7.020 <-- baud_shift -3
+   7.022 <-- baud_shift: uart1 111744 baud
+   7.500 --> text
+   7.520 <-- text
+   7.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   8.000 --> baud_shift -4
+   8.020 <-- baud_shift -4
+   8.022 <-- baud_shift: uart1 110592 baud
+   8.500 --> text
+   8.520 <-- text
+   8.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   9.000 --> baud_shift -5
+   9.020 <-- baud_shift -5
+   9.022 <-- baud_shift: uart1 109440 baud
+   9.500 --> text
+   9.520 <-- text
+   9.522 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  10.000 --> baud_shift -6
+  10.020 <-- baud_shift -6
+  10.022 <-- baud_shift: uart1 108288 baud
+  10.500 --> text
+  10.520 <-- text
+  10.522 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  11.000 --> baud_shift 3
+  11.020 <-- baud_shift 3
+  11.022 <-- baud_shift: uart1 118656 baud
+  11.500 --> text
+  11.520 <-- text
+  11.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  12.000 --> baud_shift 4
+  12.020 <-- baud_shift 4
+  12.022 <-- baud_shift: uart1 119808 baud
+  12.500 --> text
+  12.520 <-- text
+  12.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  13.000 --> baud_shift 5
+  13.020 <-- baud_shift 5
+  13.022 <-- baud_shift: uart1 120960 baud
+  13.500 --> text
+  13.520 <-- text
+  13.522 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  14.000 --> baud_shift 6
+  14.020 <-- baud_shift 6
+  14.022 <-- baud_shift: uart1 122112 baud
+  14.500 --> text
+  14.520 <-- text
+  14.522 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  15.000 --> baud_shift -10
+  15.020 <-- baud_shift -10
+  15.022 <-- baud_shift: uart1 103680 baud
+  15.500 --> text
+  15.520 <-- text
+  15.522 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  16.000 --> baud_shift 0
+  16.020 <-- baud_shift 0
+  16.022 <-- baud_shift: uart1 115200 baud
+  16.500 --> text
+  16.520 <-- text
+  16.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  17.000 --> parity even odd
+  17.020 <-- parity even odd
+  17.022 <-- parity: uart0 even, uart1 odd
+  17.500 --> text
+  17.520 <-- text
+  17.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: PE
+  18.000 --> parity none none
+  18.020 <-- parity none none
+  18.022 <-- parity: uart0 none, uart1 none
+  18.500 --> text
+  18.520 <-- text
+  18.522 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  19.000 --> baud_shift 60
+  19.020 <-- baud_shift 60
+  19.022 <-- error: percent must be -50..50
+  19.500 --> parity even
+  19.520 <-- parity even
+  19.522 <-- error: usage parity none|even|odd none|even|odd
+итог: отправлено кадров 38, принято строк 102
+

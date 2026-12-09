@@ -5,16 +5,58 @@
 порт: SIMULATED
 источник: модель, не измерения физической платы
 начало: 2026-12-09T22:00:00
-   0,000 --> edge pp
-   0,020 <-- edge pp: rise 4.4 ms, fall 4.4 ms
-   0,522 --> edge od
-   0,542 <-- edge od: rise 221.0 ms, fall 4.4 ms
-   1,044 --> edge pp
-   1,064 <-- edge pp: rise 4.4 ms, fall 4.4 ms
-   1,566 --> edge od
-   1,586 <-- edge od: rise 221.0 ms, fall 4.4 ms
-   2,088 --> edge xx
-   2,108 <-- error: usage edge pp|od
-   2,610 --> edge
-   2,630 <-- error: usage edge pp|od
-итог: отправлено кадров 6, принято строк 6
+конденсатор, мкФ: 4.7
+   0.000 --> 
+   0.500 --> help
+   0.520 <-- help
+   0.522 <-- help             list of commands
+   0.524 <-- edge             edge pp|od
+   0.526 <-- loop             loop internal|pins
+   0.528 <-- echo             echo <text>
+   0.530 <-- link             link <text>
+   0.532 <-- baud_shift       baud_shift <percent>
+   0.534 <-- text             test text
+   0.536 <-- parity           parity modes
+   0.538 <-- block            block irq|poll
+   0.540 <-- scope            scope <baud> <text>
+   0.542 <-- info             device passport
+   0.544 <-- uptime           time since reset
+   0.546 <-- led_enable       turn LED on
+   0.548 <-- led_disable      turn LED off
+   0.550 <-- led_blink        blink LED
+   0.552 <-- led_period       set period: led_period <period_ms>
+   0.554 <-- button           button state and press count
+   0.556 <-- pi_start         start pi: pi_start [<terms>]
+   0.558 <-- pi               pi result or status
+   0.560 <-- profiling        stopwatch results
+   0.562 <-- profiling_reset  reset stopwatches
+   1.500 --> info
+   1.520 <-- info
+   1.522 <-- name: 331-uart
+   1.524 <-- version: 1.0.0
+   1.526 <-- project: 331-uart
+   1.528 <-- repo: https://github.com/CatMarsel/es-student
+   1.530 <-- board: pico
+   1.532 <-- serial: 0000000000000000
+   1.534 <-- chip: manufacturer 0x000, part 0x0000, revision 0
+   1.536 <-- pico-sdk: simulated
+   2.500 --> edge pp
+   2.520 <-- edge pp
+   2.522 <-- edge pp: rise 4.4 ms, fall 4.4 ms
+   5.500 --> edge od
+   5.520 <-- edge od
+   5.522 <-- edge od: rise 221.0 ms, fall 4.4 ms
+  10.500 --> edge pp
+  10.520 <-- edge pp
+  10.522 <-- edge pp: rise 4.4 ms, fall 4.4 ms
+  13.500 --> edge od
+  13.520 <-- edge od
+  13.522 <-- edge od: rise 221.0 ms, fall 4.4 ms
+  18.500 --> edge xx
+  18.520 <-- edge xx
+  18.522 <-- error: usage edge pp|od
+  19.000 --> edge
+  19.020 <-- edge
+  19.022 <-- error: usage edge pp|od
+итог: отправлено кадров 9, принято строк 43
+

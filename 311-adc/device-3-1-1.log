@@ -5,10 +5,45 @@
 порт: SIMULATED
 источник: модель, не измерения физической платы
 начало: 2026-12-09T22:00:00
-   0,000 --> get_voltage
-   0,020 <-- voltage: 0.002 V
-   0,522 --> get_voltage
-   0,542 <-- voltage: 3.299 V
-   1,044 --> get_voltage
-   1,064 <-- voltage: 1.650 V
-итог: отправлено кадров 3, принято строк 3
+   0.000 --> 
+   0.500 --> help
+   0.520 <-- help
+   0.522 <-- help             list of commands
+   0.524 <-- get_voltage      read voltage
+   0.526 <-- get_temp         read temperature
+   0.528 <-- tm_start         start telemetry: tm_start [<period_ms>]
+   0.530 <-- tm_stop          stop telemetry
+   0.532 <-- charge_on        charge RC
+   0.534 <-- charge_off       discharge RC
+   0.536 <-- info             device passport
+   0.538 <-- uptime           time since reset
+   0.540 <-- led_enable       turn LED on
+   0.542 <-- led_disable      turn LED off
+   0.544 <-- led_blink        blink LED
+   0.546 <-- led_period       set period: led_period <period_ms>
+   0.548 <-- button           button state and press count
+   0.550 <-- pi_start         start pi: pi_start [<terms>]
+   0.552 <-- pi               pi result or status
+   0.554 <-- profiling        stopwatch results
+   0.556 <-- profiling_reset  reset stopwatches
+   1.500 --> info
+   1.520 <-- info
+   1.522 <-- name: 311-adc
+   1.524 <-- version: 1.0.0
+   1.526 <-- project: 311-adc
+   1.528 <-- repo: https://github.com/CatMarsel/es-student
+   1.530 <-- board: pico
+   1.532 <-- serial: 0000000000000000
+   1.534 <-- chip: manufacturer 0x000, part 0x0000, revision 0
+   1.536 <-- pico-sdk: simulated
+   2.500 --> get_voltage
+   2.520 <-- get_voltage
+   2.522 <-- voltage: 0.002 V
+   3.500 --> get_voltage
+   3.520 <-- get_voltage
+   3.522 <-- voltage: 3.299 V
+   4.500 --> get_voltage
+   4.520 <-- get_voltage
+   4.522 <-- voltage: 1.650 V
+итог: отправлено кадров 6, принято строк 34
+
