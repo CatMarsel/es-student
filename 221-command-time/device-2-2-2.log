@@ -8,7 +8,7 @@
    0.000 --> uptime
    0.020 <-- uptime
    0.021 <-- dbg read_line:133 got uptime
-   0.022 <-- uptime: 4020 ms
+   0.022 <-- uptime: 4220 ms
    0.430 --> boot_info
    0.450 <-- boot_info
    0.451 <-- dbg read_line:133 got boot_info
@@ -17,12 +17,12 @@
    0.456 <--   reset        0x100001f7
    0.458 <--   reset (even) 0x100001f6
    0.460 <-- gpio in        0xd0000004
-   0.462 <--   led bit      0
-   0.464 <--   gpio_get     0
+   0.462 <--   led bit      1
+   0.464 <--   gpio_get     1
    0.860 --> uptime
    0.880 <-- uptime
    0.881 <-- dbg read_line:133 got uptime
-   0.882 <-- uptime: 4880 ms
+   0.882 <-- uptime: 5080 ms
    1.290 --> boot_info
    1.310 <-- boot_info
    1.311 <-- dbg read_line:133 got boot_info
@@ -31,12 +31,12 @@
    1.316 <--   reset        0x100001f7
    1.318 <--   reset (even) 0x100001f6
    1.320 <-- gpio in        0xd0000004
-   1.322 <--   led bit      0
-   1.324 <--   gpio_get     0
+   1.322 <--   led bit      1
+   1.324 <--   gpio_get     1
    1.720 --> uptime
    1.740 <-- uptime
    1.741 <-- dbg read_line:133 got uptime
-   1.742 <-- uptime: 5740 ms
+   1.742 <-- uptime: 5940 ms
    2.150 --> boot_info
    2.170 <-- boot_info
    2.171 <-- dbg read_line:133 got boot_info
@@ -50,7 +50,7 @@
    2.580 --> uptime
    2.600 <-- uptime
    2.601 <-- dbg read_line:133 got uptime
-   2.602 <-- uptime: 6600 ms
+   2.602 <-- uptime: 6800 ms
    3.010 --> boot_info
    3.030 <-- boot_info
    3.031 <-- dbg read_line:133 got boot_info
