@@ -1,0 +1,26 @@
+задание: 3.3.2
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> loop internal
+   0,020 <-- loop: internal
+   0,522 --> echo ping
+   0,542 <-- rx: ping err: none
+   1,044 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   1,064 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   1,566 --> loop pins
+   1,586 <-- loop: pins
+   2,088 --> echo ping
+   2,108 <-- rx: ping err: none
+   2,610 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   2,630 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   3,132 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUVW
+   3,152 <-- error: text longer than 32
+   3,654 --> echo
+   3,674 <-- error: usage echo <text>
+   4,176 --> loop xx
+   4,196 <-- error: usage loop internal|pins
+итог: отправлено кадров 9, принято строк 9

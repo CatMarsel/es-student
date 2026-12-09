@@ -1,0 +1,22 @@
+задание: 3.2.3
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> dma_cap 1000
+   0,020 <-- dma_cap: 1000 samples in 22675 us, expected 22675 us, min 2038 max 2058 mean 2048.0
+   0,522 --> dma_cap 4410
+   0,542 <-- dma_cap: 4410 samples in 100001 us, expected 100000 us, min 2038 max 2058 mean 2048.0
+   1,044 --> dma_cap 8192
+   1,064 <-- dma_cap: 8192 samples in 185760 us, expected 185759 us, min 2038 max 2058 mean 2048.0
+   1,566 --> uptime
+   1,586 <-- uptime: 6000 ms
+   2,088 --> dma_cap 0
+   2,108 <-- error: N must be 1..8192
+   2,610 --> dma_cap 9000
+   2,630 <-- error: N must be 1..8192
+   3,132 --> dma_cap
+   3,152 <-- error: usage dma_cap <N>
+итог: отправлено кадров 7, принято строк 7

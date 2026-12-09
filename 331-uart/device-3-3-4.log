@@ -1,0 +1,24 @@
+задание: 3.3.4
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> loop pins
+   0,020 <-- loop: pins
+   0,522 --> parity none none
+   0,542 <-- parity: uart0 none, uart1 none
+   1,044 --> baud_shift 0
+   1,064 <-- baud_shift: uart1 115200 baud
+   1,566 --> block irq
+   1,586 <-- block irq: 64/64 match, err: none
+   2,088 --> block poll
+   2,108 <-- block poll: 32/64 match, err: OE
+   2,610 --> block irq
+   2,630 <-- block irq: 64/64 match, err: none
+   3,132 --> block poll
+   3,152 <-- block poll: 32/64 match, err: OE
+   3,654 --> block xx
+   3,674 <-- error: usage block irq|poll
+итог: отправлено кадров 8, принято строк 8

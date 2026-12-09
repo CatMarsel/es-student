@@ -1,0 +1,79 @@
+задание: 3.3.3
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> loop pins
+   0,020 <-- loop: pins
+   0,522 --> parity none none
+   0,542 <-- parity: uart0 none, uart1 none
+   1,044 --> link ping
+   1,064 <-- 0->1: ping err: none
+   1,066 <-- 1->0: ping err: none
+   1,568 --> baud_shift 0
+   1,588 <-- baud_shift: uart1 115200 baud
+   2,090 --> text
+   2,110 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   2,612 --> baud_shift 2
+   2,632 <-- baud_shift: uart1 117504 baud
+   3,134 --> text
+   3,154 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   3,656 --> baud_shift -2
+   3,676 <-- baud_shift: uart1 112896 baud
+   4,178 --> text
+   4,198 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   4,700 --> baud_shift -3
+   4,720 <-- baud_shift: uart1 111744 baud
+   5,222 --> text
+   5,242 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   5,744 --> baud_shift -4
+   5,764 <-- baud_shift: uart1 110592 baud
+   6,266 --> text
+   6,286 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   6,788 --> baud_shift -5
+   6,808 <-- baud_shift: uart1 109440 baud
+   7,310 --> text
+   7,330 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+   7,832 --> baud_shift -6
+   7,852 <-- baud_shift: uart1 108288 baud
+   8,354 --> text
+   8,374 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+   8,876 --> baud_shift 3
+   8,896 <-- baud_shift: uart1 118656 baud
+   9,398 --> text
+   9,418 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   9,920 --> baud_shift 4
+   9,940 <-- baud_shift: uart1 119808 baud
+  10,442 --> text
+  10,462 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  10,964 --> baud_shift 5
+  10,984 <-- baud_shift: uart1 120960 baud
+  11,486 --> text
+  11,506 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  12,008 --> baud_shift 6
+  12,028 <-- baud_shift: uart1 122112 baud
+  12,530 --> text
+  12,550 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  13,052 --> baud_shift -10
+  13,072 <-- baud_shift: uart1 103680 baud
+  13,574 --> text
+  13,594 <-- text: 32 chars 0.2.4.6.8.A.C.E.G.I.K.M.O.Q.S.U. err: FE
+  14,096 --> baud_shift 0
+  14,116 <-- baud_shift: uart1 115200 baud
+  14,618 --> text
+  14,638 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  15,140 --> parity even odd
+  15,160 <-- parity: uart0 even, uart1 odd
+  15,662 --> text
+  15,682 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: PE
+  16,184 --> parity none none
+  16,204 <-- parity: uart0 none, uart1 none
+  16,706 --> text
+  16,726 <-- text: 32 chars 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+  17,228 --> baud_shift 60
+  17,248 <-- error: percent must be -50..50
+  17,750 --> parity even
+  17,770 <-- error: usage parity none|even|odd none|even|odd
+итог: отправлено кадров 35, принято строк 36

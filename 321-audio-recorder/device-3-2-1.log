@@ -1,0 +1,26 @@
+задание: 3.2.1
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> timer_blink_start 250
+   0,020 <-- timer_blink: started, period 250 ms
+   0,522 --> pi_start 3000000
+   0,542 <-- pi: started, 3000000 terms
+   1,044 --> uptime
+   1,064 <-- uptime: 6163 ms
+   1,566 --> pi
+   1,586 <-- pi: running
+   2,088 --> timer_blink_stop
+   2,108 <-- timer_blink: stopped, 24 toggles
+   2,610 --> timer_blink_start 100
+   2,630 <-- timer_blink: started, period 100 ms
+   3,132 --> timer_blink_stop
+   3,152 <-- timer_blink: stopped, 20 toggles
+   3,654 --> timer_blink_start 5
+   3,674 <-- error: period_ms must be 10..60000
+   4,176 --> timer_blink_start
+   4,196 <-- error: usage timer_blink_start <period_ms>
+итог: отправлено кадров 9, принято строк 9

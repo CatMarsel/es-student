@@ -1,0 +1,20 @@
+задание: 3.3.1
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> edge pp
+   0,020 <-- edge pp: rise 4.4 ms, fall 4.4 ms
+   0,522 --> edge od
+   0,542 <-- edge od: rise 221.0 ms, fall 4.4 ms
+   1,044 --> edge pp
+   1,064 <-- edge pp: rise 4.4 ms, fall 4.4 ms
+   1,566 --> edge od
+   1,586 <-- edge od: rise 221.0 ms, fall 4.4 ms
+   2,088 --> edge xx
+   2,108 <-- error: usage edge pp|od
+   2,610 --> edge
+   2,630 <-- error: usage edge pp|od
+итог: отправлено кадров 6, принято строк 6

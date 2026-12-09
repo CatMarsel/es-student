@@ -1,0 +1,20 @@
+задание: 3.2.7
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: SIMULATED
+источник: модель, не измерения физической платы
+начало: 2026-12-09T22:00:00
+   0,000 --> mic_bias
+   0,020 <-- mic: bias 1.250 V
+   0,522 --> mic_level
+   0,542 <-- mic: level 2.0 mV rms, peak 4.0 mV, 100 ms
+   1,044 --> mic_level 50
+   1,064 <-- mic: level 2.0 mV rms, peak 4.0 mV, 50 ms
+   1,566 --> mic_level 185
+   1,586 <-- mic: level 2.0 mV rms, peak 4.0 mV, 185 ms
+   2,088 --> mic_level 0
+   2,108 <-- error: ms must be 1..185
+   2,610 --> mic_level 200
+   2,630 <-- error: ms must be 1..185
+итог: отправлено кадров 6, принято строк 6
