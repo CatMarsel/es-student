@@ -1,0 +1,7 @@
+add_library(profiling STATIC src/profiling.c)
+target_include_directories(profiling PUBLIC include)
+target_link_libraries(profiling PRIVATE pico_stdlib)
+if(NOT DEFINED PROFILING_ENABLED)
+    set(PROFILING_ENABLED 1)
+endif()
+target_compile_definitions(profiling PUBLIC PROFILING_ENABLED=${PROFILING_ENABLED})
